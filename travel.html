@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <h1>Nomad</h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destination">Destination</a></li>
+            <li><a href="#tour">Tours</a></li>
+            <li><a href="signin.html">Sign in</a></li>
+            <li><a href="register.html">Register</a></li>
+
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home">
+            <h1>Beginning Of Your Travel Journey</h1>
+            <p>Discover amazing places, unforgettable experiences
+                and the best deals-all in one place.
+            </p>
+            <div id="option">
+                <form action="">
+                    <label for="loc">Location</label>
+                    <select id="loc" name="location">
+                        <option>Where to go?</option>
+                        <option value="bali">Bali, Indonesia</option>
+                        <option value="paris">Paris, France</option>
+                        <option value="maldives">Maldives</option>
+                        <option value="london">London, UK</option>
+                        <option value="tokyo">Tokyo, Japan</option>
+                        <option value="kerala">Kerala, India</option>
+                        <option value="singapore">Singapore</option>
+                        <option value="kashmir">Kashmir, India</option>
+                        <option value="goa">Goa, India</option>
+                        <option value="manali">Manali, India</option>
+                        <option value="santorini">Santorini, Greece</option>
+                        <option value="switzerland">Switzerland, Europe</option>
+                        <option value="dubai">Dubai, UAE</option>
+                    </select>
+
+                    <label for="triptype">Trip Type</label>
+                    <select id="triptype" name="triptype">
+                        <option value="anytype">Any Type</option>
+                        <option value="adventure">Adventure</option>
+                        <option value="roadtrip">Road Trip</option>
+                        <option value="trekking">Trekking</option>
+                        <option value="family">Family Trip</option>
+                        <option value="beach">Beach Vacation</option>
+                        <option value="solo trip">Solo Trip</option>
+                        <option value="honeymoon">Honeymoon</option>
+                        <option value="camping">Camping</option>
+                        <option value="cultural">Cultural Tour</option>
+                    </select>
+
+                    <label for="duration">Duration</label>
+                    <select id="duration" name="duration">
+                        <option value="any">Any Duration</option>
+                        <option value="1-2">1-2 days</option>
+                        <option value="3-4">3-4 days</option>
+                        <option value="6-7">6-7 days</option>
+                        <option value="8-10">8-10 days</option>
+                        <option value="11-14">11-14 days</option>
+                        <option value="15-20">15-20 days</option>
+                        <option value="21-30">21-30 days</option>
+                        <option value="More than 1 month">More than 30 days</option>
+                    </select>
+
+                    <label for="price">Price</label>
+                    <select id="price" name="price">
+                        <option value="any budget">Any Budget</option>
+                        <option value="5000">Under ₹5000</option>
+                        <option value="5000-20000">₹5000-₹20,000</option>
+                        <option value="30000-40000">₹30,000-₹40,000</option>
+                        <option value="50000-70000">₹50,000-₹70,000</option>
+                        <option value="75000-80000">₹75,000-₹80,000</option>
+                        <option value="100000+"> Above ₹1,00,000</option>
+                    </select>
+
+                    <button type="submit">Search</button>
+                </form>
+            </div>
+            <div id="trust">
+                <div id="price-gurantee">
+                    <h3>Best Price Guarantee</h3>
+                </div>
+
+                <div id="support">
+                    <h3>24/7 Customer Support</h3>
+                </div>
+
+                <div id="trusted-by">
+                    <h3>Trusted by 10,000+ Travelers</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section id="destination">
+        <div id="heading">
+            <h5>TOP DESTINATIONS</h5>
+            <h2>Popular destinations</h2>
+        </div>
+        <div id="view">
+            <a href="#destination">View all destinations →</a>
+        </div>
+
+        <div class="cards-container">
+            <div class="card">
+                <span>♡</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREv90mnn7cDVcNtBn1NXkH1ZGHoROyWvpuWqfLtmZ-lQ&s=10"
+                    alt="Maldives">
+                <h2>Maldives</h2>
+                <p>⭐ 4.0(1.1k reviewed)</p>
+            </div>
+
+            <div class="card">
+                <span>♡</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7h-jj4VKmbD9Sv8fE4XeYISUoqsx7rQymOdkMM-qZng&s=10"
+                    alt="Santorini, Greece">
+                <h2>Santorini, Greece</h2>
+                <p>⭐ 4.8(1.2k reviewed)</p>
+            </div>
+
+            <div class="card">
+                <span>♡</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsOAQJZPbjNlf2xZTihtlgl047L2yeQjs6JrsAWB1XUw&s=10"
+                    alt="Bali, Indonesia">
+                <h2>Bali, Indonesia</h2>
+                <p>⭐ 4.7(980 reviewed)</p>
+            </div>
+
+            <div class="card">
+                <span>♡</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9wgSctM9wX12eCgLOLRzQfYJKnyMviRQVoByGqYsv6w&s=10"
+                    alt="Switzerland">
+                <h2>Switzerland</h2>
+                <p>⭐ 4.9(1.5k reviewed)</p>
+            </div>
+            <div class="card">
+                <span>♡</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQSQpGiVOHvk83GxeuxLxyuBpjYjrK-ddvHbv4X7Aeng&s=10"
+                    alt="Dubai, UAE">
+                <h2>Dubai, UAE</h2>
+                <p>⭐ 4.6(870 reviewed)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tour">
+        <h1>Explore Our Top Tours</h1>
+        <div class="tour1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsOAQJZPbjNlf2xZTihtlgl047L2yeQjs6JrsAWB1XUw&s=10"
+                alt="Bali Adventure">
+            <h3>Bali Adventure</h3>
+            <h5>5 Days/ 4 Nights</h5>
+            <h6>₹25,000</h6>
+            <a href="https://www.google.com/maps/place/Bali,+Indonesia/@-8.4532621,113.7522202,8z/data=!3m1!4b1!4m6!3m5!1s0x2dd141d3e8100fa1:0x24910fb14b24e690!8m2!3d-8.4095178!4d115.188916!16s%2Fg%2F121hxh1j?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank">
+                📍 View Location
+            </a>
+            <a href="bali.html">View details</a>
+            <button type="button">Book now</button>
+        </div>
+        <div class="tour1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9wgSctM9wX12eCgLOLRzQfYJKnyMviRQVoByGqYsv6w&s=10"
+                alt="Switzerland Escape">
+            <h3>Switzerland Escape</h3>
+            <h5>7 Days/ 6 Nights</h5>
+            <h6>₹65,000</h6>
+            <a href="https://www.google.com/maps/place/Switzerland/@46.7828575,5.5854943,7z/data=!3m1!4b1!4m6!3m5!1s0x478c64ef6f596d61:0x5c56b5110fcb7b15!8m2!3d46.818188!4d8.227512!16zL20vMDZtenA?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank">📍 View Location</a>
+            <a href="switzerland.html">View details</a>
+            <button type="button">Book now</button>
+
+        </div>
+        <div class="tour1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREv90mnn7cDVcNtBn1NXkH1ZGHoROyWvpuWqfLtmZ-lQ&s=10"
+                alt="Maldives Holiday">
+            <h3>Maldives Holiday</h3>
+            <h5>4 Days/ 3 Nights</h5>
+            <h6>₹35,000</h6>
+            <a href="https://www.google.com/maps/place/Maldives/@3.1087986,70.5991165,7z/data=!3m1!4b1!4m6!3m5!1s0x24b599bfaafb7bbd:0x414509e181956289!8m2!3d3.202778!4d73.22068!16zL20vMDR0eTg?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank">📍 View Location</a>
+            <a href="maldives.html">View details</a>
+            <button type="button">Book now</button>
+        </div>
+
+    </section>
+
+    <section id="why-choose-us">
+        <h5>WHY CHOOSE US</h5>
+        <h1>Travel Services You Can Trust</h1>
+    </section>
+
+    <footer>
+        <div class="f-logo"></div>
+        <div class="f-links"></div>
+        <div class="f-support"></div>
+        <div class="f-contact"></div>
+        <div class="f-bottom"></div>
+    </footer>
+</body>
+
+</html>

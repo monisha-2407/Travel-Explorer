@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-in</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            background-color: gray;
+        }
+
+        div {
+            height: 350px;
+            width: 350px;
+            border: 5px solid goldenrod;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 10px;
+            line-height: 30px;
+        }
+
+        button {
+            display: block;
+            margin: 10px auto;
+        }
+
+        input {
+            display: block;
+            margin: 10px auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h3>Nomad</h3>
+        <h2>Welcome Back!</h2>
+        <h4>Sign in to continue your travel journey.</h4>
+
+        <form action="">
+            <label for="mail">Email Address</label>
+            <input type="email" name="email" id="mail" placeholder="Enter your email" required>
+
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="Enter your password" required>
+            <button type="submit">Sign in</button>
+            <h4>Don't have an account? <a href="register.html">Register</a></h4>
+        </form>
+    </div>
+</body>
+
+</html>

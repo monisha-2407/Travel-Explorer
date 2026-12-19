@@ -1,0 +1,39 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    height: 100px;
+    background-color: #fff;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: sticky;
+
+}
+
+nav>ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+
+}
+
+#trust {
+    display: flex;
+}
+
+section>h1 {
+    text-align: left;
+    line-height: 30px;
+    width: 350px;
+    text-transform: unset;
+}
